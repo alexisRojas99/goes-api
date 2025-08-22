@@ -1,0 +1,26 @@
+openapi: 3.0.1
+info:
+  title: ''
+  description: ''
+externalDocs:
+  description: Swagger playground
+  url: https://editor.swagger.io/
+# servers:
+# - url: ''
+tags:
+  $include: 'tags/tags.yaml'
+schemes:
+  - 'http'
+  - 'https'
+paths:
+  $include: 'paths/paths.yaml'
+components:
+  schemas:
+    $include: 'schemas/schemas.yaml'
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+security:
+  - bearerAuth: []

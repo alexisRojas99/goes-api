@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+package-lock.json
+yarn-error.log
+yarn.lock
+.env.*
+!.env.example
+
+# directories
+.vscode/
+coverage/
+build/
+dist/
+
+# files
+test-report.xml
+*.zip
+.scannerwork/
+
+# other
+.DS_Store
+
+# Docs
+index.yaml
+*collections.json
