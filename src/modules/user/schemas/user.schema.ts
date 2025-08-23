@@ -3,8 +3,10 @@ const createUser = {
   properties: {
     name: {
       type: 'string',
+      minLength: 1,
       errorMessage: {
         type: 'The name field must be of type string',
+        minLength: 'The name field cannot be empty',
       },
     },
     email: {
