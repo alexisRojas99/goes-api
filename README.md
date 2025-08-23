@@ -1,20 +1,6 @@
 # GOES API
 
-## Instructions
-
-### Step 1: Clone this repository
-
-Execute command for clone this repository:
-
-```bash
-git clone https://www.example.com/name.git
-```
-
-### Step 2: Create new file environment
-
-Create new file environment with name `.env.development` and copy content from `.env.example` to `.env.development` file.
-
-### Step 3: Install dependencies
+## 1. Install dependencies
 
 Execute command for install dependencies:
 
@@ -22,13 +8,11 @@ Execute command for install dependencies:
 npm install
 ```
 
-Execute docker compose for create database:
+## 2. Create new file environment
 
-```bash
-npm run docker:database:up
-```
+Create new file environment with name `.env.development` and copy content from `.env.example` to `.env.development` file.
 
-### Step 4: Run project
+## 3. Start the development server
 
 Execute command for run project:
 
@@ -38,4 +22,26 @@ npm run docs
 npm run dev
 ```
 
-#### To consider that you need to have installed nodejs 20.0.0 and npm or yarn
+## You can find the technical answers in the “questions” folder.
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Contact
+
+Developer by _Alexis Rojas_ - rojas.estrada19@gmail.com
+
+Project Link: [https://github.com/alexisRojas99/goes-api](https://github.com/alexisRojas99/goes-api)
+
+## Screenshots
+
+### Validation
+
+### Create task
+
+### Get all tasks
+
+### Update task
+
+### Delete task
